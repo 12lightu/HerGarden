@@ -10,7 +10,7 @@ import numpy as np
 import pygame
 
 IMAGE_PATH = "images/1.jpeg"  # change your picture here
-MUSIC_PATH = "songs/song1.mp3"                                        # optional
+MUSIC_PATH = "songs/song1.ogg"                                        # optional
 W, H, PANEL = 480, 820, 130
 VH = H - PANEL
 N, LOOP = 60000, 22.0
